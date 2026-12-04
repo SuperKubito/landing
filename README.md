@@ -15,6 +15,8 @@ Sitio estático, sin build ni dependencias que instalar.
 ## Estructura
 
 - `index.html`: página completa (estilos, markup y escena 3D).
+- `logo-claro.png` (header, sobre fondo oscuro) y `logo-azul.png` (footer, sobre fondo claro).
+- `favicon.ico`, `favicon-48.png` y `apple-touch-icon.png`: íconos de la pestaña y del home screen (mascota sobre Azul de Marca).
 - `models/models.js`: modelos 3D (`.glb` exportados de Blender) codificados en base64 en `window.GLB`. Se cargan como script para que la página funcione sin servidor de archivos.
 
 ## Correr en local
@@ -34,4 +36,3 @@ GitHub Pages publica la rama `main` desde la raíz. Cada push a `main` republica
 ## Pendientes
 
 - Reemplazar los links de contacto placeholder (`wa.me/`, `mailto:correo@dominio.com`) y el perfil de LinkedIn.
-- Cambiar el título de la pestaña ("Método 2: modelos .glb"), que es de prototipo.
