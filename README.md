@@ -15,7 +15,7 @@ Sitio estático, sin build ni dependencias que instalar.
 ## Estructura
 
 - `index.html`: página completa (estilos, markup y escena 3D).
-- `logo-claro.png` (header, sobre fondo oscuro) y `logo-azul.png` (footer, sobre fondo claro).
+- `logo-azul.png`: logo del footer (sobre fondo claro). El header usa el nombre en texto.
 - `favicon.ico`, `favicon-48.png` y `apple-touch-icon.png`: íconos de la pestaña y del home screen (mascota sobre Azul de Marca).
 - `models/models.js`: modelos 3D (`.glb` exportados de Blender) codificados en base64 en `window.GLB`. Se cargan como script para que la página funcione sin servidor de archivos.
 
